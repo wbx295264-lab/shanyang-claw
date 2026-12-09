@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local state
+/.env
+/.env.*
+!/.env.example
+/.idea/
+/logs/
+/memory/private_memory.txt
